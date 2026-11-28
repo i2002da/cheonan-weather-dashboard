@@ -10,54 +10,18 @@
     "name": "천안아이파크 6단지",
     "perceivedTemperature": 0.6,
     "temperature": 3.5,
-    "humidity": 61.6,
-    "occurredAt": "2026-11-29 00:53:26"
+    "humidity": 62.2,
+    "occurredAt": "2026-11-29 00:58:26"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261128",
     "baseTime": "2300",
-    "generatedAt": "2026-11-29T00:55:17+09:00",
+    "generatedAt": "2026-11-29T01:00:42+09:00",
     "hourly": [
       {
         "date": "20261129",
-        "time": "0100",
-        "temperature": 2.0,
-        "condition": "맑음",
-        "sky": "1",
-        "pty": "0",
-        "precipProb": 0
-      },
-      {
-        "date": "20261129",
-        "time": "0300",
-        "temperature": 0.0,
-        "condition": "맑음",
-        "sky": "1",
-        "pty": "0",
-        "precipProb": 0
-      },
-      {
-        "date": "20261129",
-        "time": "0500",
-        "temperature": -1.0,
-        "condition": "맑음",
-        "sky": "1",
-        "pty": "0",
-        "precipProb": 0
-      },
-      {
-        "date": "20261129",
-        "time": "0700",
-        "temperature": -2.0,
-        "condition": "맑음",
-        "sky": "1",
-        "pty": "0",
-        "precipProb": 0
-      },
-      {
-        "date": "20261129",
-        "time": "0900",
+        "time": "0200",
         "temperature": 1.0,
         "condition": "맑음",
         "sky": "1",
@@ -66,8 +30,44 @@
       },
       {
         "date": "20261129",
-        "time": "1100",
-        "temperature": 4.0,
+        "time": "0400",
+        "temperature": -1.0,
+        "condition": "맑음",
+        "sky": "1",
+        "pty": "0",
+        "precipProb": 0
+      },
+      {
+        "date": "20261129",
+        "time": "0600",
+        "temperature": -2.0,
+        "condition": "맑음",
+        "sky": "1",
+        "pty": "0",
+        "precipProb": 0
+      },
+      {
+        "date": "20261129",
+        "time": "0800",
+        "temperature": -2.0,
+        "condition": "맑음",
+        "sky": "1",
+        "pty": "0",
+        "precipProb": 0
+      },
+      {
+        "date": "20261129",
+        "time": "1000",
+        "temperature": 3.0,
+        "condition": "맑음",
+        "sky": "1",
+        "pty": "0",
+        "precipProb": 0
+      },
+      {
+        "date": "20261129",
+        "time": "1200",
+        "temperature": 6.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-11-28T15:55:27Z"
+  "updatedAt": "2026-11-28T16:00:47Z"
 }
