@@ -8,21 +8,21 @@
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": 14.8,
-    "temperature": 12.9,
-    "humidity": 83.3,
-    "occurredAt": "2026-12-03 05:08:06"
+    "perceivedTemperature": 14.7,
+    "temperature": 12.7,
+    "humidity": 84.0,
+    "occurredAt": "2026-12-03 05:13:06"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261203",
-    "baseTime": "0200",
-    "generatedAt": "2026-12-03T05:10:34+09:00",
+    "baseTime": "0500",
+    "generatedAt": "2026-12-03T05:15:24+09:00",
     "hourly": [
       {
         "date": "20261203",
         "time": "0600",
-        "temperature": 11.0,
+        "temperature": 10.0,
         "condition": "비",
         "sky": "4",
         "pty": "1",
@@ -31,7 +31,7 @@
       {
         "date": "20261203",
         "time": "0800",
-        "temperature": 12.0,
+        "temperature": 11.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -40,7 +40,7 @@
       {
         "date": "20261203",
         "time": "1000",
-        "temperature": 13.0,
+        "temperature": 12.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -49,7 +49,7 @@
       {
         "date": "20261203",
         "time": "1200",
-        "temperature": 12.0,
+        "temperature": 11.0,
         "condition": "비",
         "sky": "4",
         "pty": "1",
@@ -58,7 +58,7 @@
       {
         "date": "20261203",
         "time": "1400",
-        "temperature": 13.0,
+        "temperature": 12.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -67,7 +67,7 @@
       {
         "date": "20261203",
         "time": "1600",
-        "temperature": 12.0,
+        "temperature": 11.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -77,8 +77,8 @@
     "daily": [
       {
         "date": "20261203",
-        "tempMax": 14.0,
-        "tempMin": 10.0,
+        "tempMax": 13.0,
+        "tempMin": 5.0,
         "precipProb": 60,
         "amCondition": "비",
         "pmCondition": "비"
@@ -86,7 +86,7 @@
       {
         "date": "20261204",
         "tempMax": 13.0,
-        "tempMin": -1.0,
+        "tempMin": -2.0,
         "precipProb": 0,
         "amCondition": "맑음",
         "pmCondition": "맑음"
@@ -102,12 +102,12 @@
       {
         "date": "20261206",
         "tempMax": 16.0,
-        "tempMin": 10.0,
+        "tempMin": 9.0,
         "precipProb": 90,
         "amCondition": "비",
         "pmCondition": "비"
       }
     ]
   },
-  "updatedAt": "2026-12-02T20:10:40Z"
+  "updatedAt": "2026-12-02T20:15:30Z"
 }
