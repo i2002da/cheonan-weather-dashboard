@@ -8,20 +8,20 @@
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": 18.3,
-    "temperature": 18.0,
-    "humidity": 56.9,
-    "occurredAt": "2026-12-02 13:53:08"
+    "perceivedTemperature": 18.2,
+    "temperature": 17.8,
+    "humidity": 57.7,
+    "occurredAt": "2026-12-02 13:58:08"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261202",
     "baseTime": "1100",
-    "generatedAt": "2026-12-02T13:55:17+09:00",
+    "generatedAt": "2026-12-02T14:00:38+09:00",
     "hourly": [
       {
         "date": "20261202",
-        "time": "1400",
+        "time": "1500",
         "temperature": 18.0,
         "condition": "맑음",
         "sky": "1",
@@ -30,8 +30,8 @@
       },
       {
         "date": "20261202",
-        "time": "1600",
-        "temperature": 17.0,
+        "time": "1700",
+        "temperature": 16.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -39,16 +39,7 @@
       },
       {
         "date": "20261202",
-        "time": "1800",
-        "temperature": 14.0,
-        "condition": "구름많음",
-        "sky": "3",
-        "pty": "0",
-        "precipProb": 20
-      },
-      {
-        "date": "20261202",
-        "time": "2000",
+        "time": "1900",
         "temperature": 13.0,
         "condition": "흐림",
         "sky": "4",
@@ -57,21 +48,30 @@
       },
       {
         "date": "20261202",
-        "time": "2200",
-        "temperature": 12.0,
+        "time": "2100",
+        "temperature": 13.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
         "precipProb": 30
       },
       {
-        "date": "20261203",
-        "time": "0000",
+        "date": "20261202",
+        "time": "2300",
         "temperature": 12.0,
         "condition": "구름많음",
         "sky": "3",
         "pty": "0",
         "precipProb": 20
+      },
+      {
+        "date": "20261203",
+        "time": "0100",
+        "temperature": 12.0,
+        "condition": "흐림",
+        "sky": "4",
+        "pty": "0",
+        "precipProb": 30
       }
     ],
     "daily": [
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-02T04:55:27Z"
+  "updatedAt": "2026-12-02T05:00:45Z"
 }
