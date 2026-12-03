@@ -8,20 +8,29 @@
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": 12.3,
-    "temperature": 10.9,
-    "humidity": 74.2,
-    "occurredAt": "2026-12-03 12:53:06"
+    "perceivedTemperature": 12.7,
+    "temperature": 11.4,
+    "humidity": 72.5,
+    "occurredAt": "2026-12-03 12:58:09"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261203",
     "baseTime": "1100",
-    "generatedAt": "2026-12-03T12:55:17+09:00",
+    "generatedAt": "2026-12-03T13:00:36+09:00",
     "hourly": [
       {
         "date": "20261203",
-        "time": "1300",
+        "time": "1400",
+        "temperature": 12.0,
+        "condition": "구름많음",
+        "sky": "3",
+        "pty": "0",
+        "precipProb": 20
+      },
+      {
+        "date": "20261203",
+        "time": "1600",
         "temperature": 11.0,
         "condition": "맑음",
         "sky": "1",
@@ -30,8 +39,8 @@
       },
       {
         "date": "20261203",
-        "time": "1500",
-        "temperature": 12.0,
+        "time": "1800",
+        "temperature": 8.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -39,16 +48,7 @@
       },
       {
         "date": "20261203",
-        "time": "1700",
-        "temperature": 10.0,
-        "condition": "맑음",
-        "sky": "1",
-        "pty": "0",
-        "precipProb": 0
-      },
-      {
-        "date": "20261203",
-        "time": "1900",
+        "time": "2000",
         "temperature": 7.0,
         "condition": "맑음",
         "sky": "1",
@@ -57,17 +57,17 @@
       },
       {
         "date": "20261203",
-        "time": "2100",
-        "temperature": 6.0,
+        "time": "2200",
+        "temperature": 5.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
         "precipProb": 0
       },
       {
-        "date": "20261203",
-        "time": "2300",
-        "temperature": 5.0,
+        "date": "20261204",
+        "time": "0000",
+        "temperature": 4.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-03T03:55:27Z"
+  "updatedAt": "2026-12-03T04:00:45Z"
 }
