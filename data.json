@@ -11,17 +11,17 @@
     "perceivedTemperature": 3.5,
     "temperature": 3.5,
     "humidity": 85.9,
-    "occurredAt": "2026-12-04 23:52:57"
+    "occurredAt": "2026-12-04 23:57:56"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261204",
     "baseTime": "2300",
-    "generatedAt": "2026-12-04T23:55:21+09:00",
+    "generatedAt": "2026-12-05T00:00:43+09:00",
     "hourly": [
       {
         "date": "20261205",
-        "time": "0000",
+        "time": "0100",
         "temperature": 6.0,
         "condition": "맑음",
         "sky": "1",
@@ -30,34 +30,7 @@
       },
       {
         "date": "20261205",
-        "time": "0200",
-        "temperature": 6.0,
-        "condition": "구름많음",
-        "sky": "3",
-        "pty": "0",
-        "precipProb": 20
-      },
-      {
-        "date": "20261205",
-        "time": "0400",
-        "temperature": 5.0,
-        "condition": "흐림",
-        "sky": "4",
-        "pty": "0",
-        "precipProb": 30
-      },
-      {
-        "date": "20261205",
-        "time": "0600",
-        "temperature": 5.0,
-        "condition": "흐림",
-        "sky": "4",
-        "pty": "0",
-        "precipProb": 30
-      },
-      {
-        "date": "20261205",
-        "time": "0800",
+        "time": "0300",
         "temperature": 6.0,
         "condition": "흐림",
         "sky": "4",
@@ -66,12 +39,39 @@
       },
       {
         "date": "20261205",
-        "time": "1000",
-        "temperature": 9.0,
+        "time": "0500",
+        "temperature": 5.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
         "precipProb": 30
+      },
+      {
+        "date": "20261205",
+        "time": "0700",
+        "temperature": 5.0,
+        "condition": "흐림",
+        "sky": "4",
+        "pty": "0",
+        "precipProb": 30
+      },
+      {
+        "date": "20261205",
+        "time": "0900",
+        "temperature": 8.0,
+        "condition": "흐림",
+        "sky": "4",
+        "pty": "0",
+        "precipProb": 30
+      },
+      {
+        "date": "20261205",
+        "time": "1100",
+        "temperature": 10.0,
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 60
       }
     ],
     "daily": [
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-04T14:55:29Z"
+  "updatedAt": "2026-12-04T15:00:51Z"
 }
