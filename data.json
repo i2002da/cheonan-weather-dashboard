@@ -10,18 +10,18 @@
     "name": "천안아이파크 6단지",
     "perceivedTemperature": 7.2,
     "temperature": 8.4,
-    "humidity": 88.5,
-    "occurredAt": "2026-12-05 14:52:54"
+    "humidity": 88.6,
+    "occurredAt": "2026-12-05 14:57:53"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261205",
     "baseTime": "1400",
-    "generatedAt": "2026-12-05T14:55:16+09:00",
+    "generatedAt": "2026-12-05T15:00:34+09:00",
     "hourly": [
       {
         "date": "20261205",
-        "time": "1500",
+        "time": "1600",
         "temperature": 10.0,
         "condition": "비",
         "sky": "4",
@@ -30,7 +30,7 @@
       },
       {
         "date": "20261205",
-        "time": "1700",
+        "time": "1800",
         "temperature": 11.0,
         "condition": "비",
         "sky": "4",
@@ -39,7 +39,7 @@
       },
       {
         "date": "20261205",
-        "time": "1900",
+        "time": "2000",
         "temperature": 11.0,
         "condition": "비",
         "sky": "4",
@@ -48,7 +48,16 @@
       },
       {
         "date": "20261205",
-        "time": "2100",
+        "time": "2200",
+        "temperature": 11.0,
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 80
+      },
+      {
+        "date": "20261206",
+        "time": "0000",
         "temperature": 11.0,
         "condition": "비",
         "sky": "4",
@@ -56,22 +65,13 @@
         "precipProb": 70
       },
       {
-        "date": "20261205",
-        "time": "2300",
-        "temperature": 11.0,
-        "condition": "비",
-        "sky": "4",
-        "pty": "1",
-        "precipProb": 90
-      },
-      {
         "date": "20261206",
-        "time": "0100",
+        "time": "0200",
         "temperature": 13.0,
         "condition": "비",
         "sky": "4",
         "pty": "1",
-        "precipProb": 60
+        "precipProb": 80
       }
     ],
     "daily": [
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-05T05:55:24Z"
+  "updatedAt": "2026-12-05T06:00:40Z"
 }
