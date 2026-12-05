@@ -11,13 +11,13 @@
     "perceivedTemperature": 9.8,
     "temperature": 9.8,
     "humidity": 89.6,
-    "occurredAt": "2026-12-06 05:07:51"
+    "occurredAt": "2026-12-06 05:12:51"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261206",
-    "baseTime": "0200",
-    "generatedAt": "2026-12-06T05:10:23+09:00",
+    "baseTime": "0500",
+    "generatedAt": "2026-12-06T05:15:21+09:00",
     "hourly": [
       {
         "date": "20261206",
@@ -40,7 +40,7 @@
       {
         "date": "20261206",
         "time": "1000",
-        "temperature": 13.0,
+        "temperature": 14.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -58,7 +58,7 @@
       {
         "date": "20261206",
         "time": "1400",
-        "temperature": 16.0,
+        "temperature": 17.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -67,7 +67,7 @@
       {
         "date": "20261206",
         "time": "1600",
-        "temperature": 16.0,
+        "temperature": 17.0,
         "condition": "비",
         "sky": "4",
         "pty": "1",
@@ -79,13 +79,13 @@
         "date": "20261206",
         "tempMax": 17.0,
         "tempMin": 10.0,
-        "precipProb": 70,
-        "amCondition": "비",
+        "precipProb": 60,
+        "amCondition": "흐림",
         "pmCondition": "비"
       },
       {
         "date": "20261207",
-        "tempMax": 14.0,
+        "tempMax": 15.0,
         "tempMin": 11.0,
         "precipProb": 60,
         "amCondition": "비",
@@ -93,7 +93,7 @@
       },
       {
         "date": "20261208",
-        "tempMax": 12.0,
+        "tempMax": 11.0,
         "tempMin": 9.0,
         "precipProb": 60,
         "amCondition": "비",
@@ -101,13 +101,13 @@
       },
       {
         "date": "20261209",
-        "tempMax": 9.0,
-        "tempMin": 7.0,
+        "tempMax": 8.0,
+        "tempMin": 6.0,
         "precipProb": 60,
         "amCondition": "비",
         "pmCondition": "비"
       }
     ]
   },
-  "updatedAt": "2026-12-05T20:10:31Z"
+  "updatedAt": "2026-12-05T20:15:29Z"
 }
