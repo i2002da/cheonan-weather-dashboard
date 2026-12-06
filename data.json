@@ -8,21 +8,30 @@
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": 15.7,
+    "perceivedTemperature": 15.6,
     "temperature": 13.6,
-    "humidity": 85.2,
-    "occurredAt": "2026-12-06 14:52:51"
+    "humidity": 84.8,
+    "occurredAt": "2026-12-06 14:57:51"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261206",
     "baseTime": "1400",
-    "generatedAt": "2026-12-06T14:55:24+09:00",
+    "generatedAt": "2026-12-06T15:00:32+09:00",
     "hourly": [
       {
         "date": "20261206",
-        "time": "1500",
+        "time": "1600",
         "temperature": 17.0,
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 60
+      },
+      {
+        "date": "20261206",
+        "time": "1800",
+        "temperature": 15.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -30,16 +39,7 @@
       },
       {
         "date": "20261206",
-        "time": "1700",
-        "temperature": 16.0,
-        "condition": "흐림",
-        "sky": "4",
-        "pty": "0",
-        "precipProb": 30
-      },
-      {
-        "date": "20261206",
-        "time": "1900",
+        "time": "2000",
         "temperature": 15.0,
         "condition": "비",
         "sky": "4",
@@ -48,16 +48,7 @@
       },
       {
         "date": "20261206",
-        "time": "2100",
-        "temperature": 14.0,
-        "condition": "비",
-        "sky": "4",
-        "pty": "1",
-        "precipProb": 60
-      },
-      {
-        "date": "20261206",
-        "time": "2300",
+        "time": "2200",
         "temperature": 14.0,
         "condition": "비",
         "sky": "4",
@@ -66,7 +57,16 @@
       },
       {
         "date": "20261207",
-        "time": "0100",
+        "time": "0000",
+        "temperature": 14.0,
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 60
+      },
+      {
+        "date": "20261207",
+        "time": "0200",
         "temperature": 13.0,
         "condition": "비",
         "sky": "4",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-06T05:55:29Z"
+  "updatedAt": "2026-12-06T06:00:41Z"
 }
