@@ -11,17 +11,17 @@
     "perceivedTemperature": 15.0,
     "temperature": 12.8,
     "humidity": 87.7,
-    "occurredAt": "2026-12-06 13:52:51"
+    "occurredAt": "2026-12-06 13:57:51"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261206",
     "baseTime": "1100",
-    "generatedAt": "2026-12-06T13:55:18+09:00",
+    "generatedAt": "2026-12-06T14:00:32+09:00",
     "hourly": [
       {
         "date": "20261206",
-        "time": "1400",
+        "time": "1500",
         "temperature": 17.0,
         "condition": "흐림",
         "sky": "4",
@@ -30,17 +30,8 @@
       },
       {
         "date": "20261206",
-        "time": "1600",
-        "temperature": 17.0,
-        "condition": "비",
-        "sky": "4",
-        "pty": "1",
-        "precipProb": 60
-      },
-      {
-        "date": "20261206",
-        "time": "1800",
-        "temperature": 15.0,
+        "time": "1700",
+        "temperature": 16.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -48,7 +39,7 @@
       },
       {
         "date": "20261206",
-        "time": "2000",
+        "time": "1900",
         "temperature": 15.0,
         "condition": "비",
         "sky": "4",
@@ -57,7 +48,16 @@
       },
       {
         "date": "20261206",
-        "time": "2200",
+        "time": "2100",
+        "temperature": 14.0,
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 60
+      },
+      {
+        "date": "20261206",
+        "time": "2300",
         "temperature": 14.0,
         "condition": "비",
         "sky": "4",
@@ -66,8 +66,8 @@
       },
       {
         "date": "20261207",
-        "time": "0000",
-        "temperature": 14.0,
+        "time": "0100",
+        "temperature": 13.0,
         "condition": "비",
         "sky": "4",
         "pty": "1",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-06T04:55:25Z"
+  "updatedAt": "2026-12-06T05:00:40Z"
 }
