@@ -10,27 +10,36 @@
     "name": "천안아이파크 6단지",
     "perceivedTemperature": 15.9,
     "temperature": 14.4,
-    "humidity": 75.6,
-    "occurredAt": "2026-12-07 08:52:45"
+    "humidity": 75.7,
+    "occurredAt": "2026-12-07 08:57:45"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261207",
     "baseTime": "0800",
-    "generatedAt": "2026-12-07T08:55:15+09:00",
+    "generatedAt": "2026-12-07T09:00:38+09:00",
     "hourly": [
       {
         "date": "20261207",
-        "time": "0900",
+        "time": "1000",
+        "temperature": 14.0,
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 60
+      },
+      {
+        "date": "20261207",
+        "time": "1200",
         "temperature": 13.0,
-        "condition": "흐림",
+        "condition": "비",
         "sky": "4",
-        "pty": "0",
-        "precipProb": 30
+        "pty": "1",
+        "precipProb": 60
       },
       {
         "date": "20261207",
-        "time": "1100",
+        "time": "1400",
         "temperature": 14.0,
         "condition": "비",
         "sky": "4",
@@ -39,7 +48,7 @@
       },
       {
         "date": "20261207",
-        "time": "1300",
+        "time": "1600",
         "temperature": 14.0,
         "condition": "비",
         "sky": "4",
@@ -48,26 +57,17 @@
       },
       {
         "date": "20261207",
-        "time": "1500",
-        "temperature": 14.0,
-        "condition": "비",
-        "sky": "4",
-        "pty": "1",
-        "precipProb": 60
-      },
-      {
-        "date": "20261207",
-        "time": "1700",
-        "temperature": 14.0,
-        "condition": "비",
-        "sky": "4",
-        "pty": "1",
-        "precipProb": 60
-      },
-      {
-        "date": "20261207",
-        "time": "1900",
+        "time": "1800",
         "temperature": 13.0,
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 60
+      },
+      {
+        "date": "20261207",
+        "time": "2000",
+        "temperature": 12.0,
         "condition": "비",
         "sky": "4",
         "pty": "1",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-06T23:55:24Z"
+  "updatedAt": "2026-12-07T00:00:45Z"
 }
