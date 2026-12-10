@@ -11,17 +11,17 @@
     "perceivedTemperature": 6.9,
     "temperature": 6.9,
     "humidity": 85.7,
-    "occurredAt": "2026-12-10 15:52:31"
+    "occurredAt": "2026-12-10 15:57:31"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261210",
     "baseTime": "1400",
-    "generatedAt": "2026-12-10T15:55:23+09:00",
+    "generatedAt": "2026-12-10T16:00:37+09:00",
     "hourly": [
       {
         "date": "20261210",
-        "time": "1600",
+        "time": "1700",
         "temperature": 8.0,
         "condition": "흐림",
         "sky": "4",
@@ -30,7 +30,7 @@
       },
       {
         "date": "20261210",
-        "time": "1800",
+        "time": "1900",
         "temperature": 7.0,
         "condition": "흐림",
         "sky": "4",
@@ -39,7 +39,25 @@
       },
       {
         "date": "20261210",
-        "time": "2000",
+        "time": "2100",
+        "temperature": 6.0,
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 60
+      },
+      {
+        "date": "20261210",
+        "time": "2300",
+        "temperature": 6.0,
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 60
+      },
+      {
+        "date": "20261211",
+        "time": "0100",
         "temperature": 6.0,
         "condition": "흐림",
         "sky": "4",
@@ -47,27 +65,9 @@
         "precipProb": 30
       },
       {
-        "date": "20261210",
-        "time": "2200",
-        "temperature": 6.0,
-        "condition": "비",
-        "sky": "4",
-        "pty": "1",
-        "precipProb": 60
-      },
-      {
         "date": "20261211",
-        "time": "0000",
-        "temperature": 6.0,
-        "condition": "비",
-        "sky": "4",
-        "pty": "1",
-        "precipProb": 60
-      },
-      {
-        "date": "20261211",
-        "time": "0200",
-        "temperature": 6.0,
+        "time": "0300",
+        "temperature": 5.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-10T06:55:30Z"
+  "updatedAt": "2026-12-10T07:00:44Z"
 }
