@@ -10,19 +10,19 @@
     "name": "천안아이파크 6단지",
     "perceivedTemperature": 5.3,
     "temperature": 5.3,
-    "humidity": 87.5,
-    "occurredAt": "2026-12-11 05:07:28"
+    "humidity": 87.2,
+    "occurredAt": "2026-12-11 05:12:28"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261211",
-    "baseTime": "0200",
-    "generatedAt": "2026-12-11T05:10:22+09:00",
+    "baseTime": "0500",
+    "generatedAt": "2026-12-11T05:15:31+09:00",
     "hourly": [
       {
         "date": "20261211",
         "time": "0600",
-        "temperature": 4.0,
+        "temperature": 5.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -32,10 +32,10 @@
         "date": "20261211",
         "time": "0800",
         "temperature": 4.0,
-        "condition": "맑음",
-        "sky": "1",
-        "pty": "0",
-        "precipProb": 0
+        "condition": "비",
+        "sky": "4",
+        "pty": "1",
+        "precipProb": 60
       },
       {
         "date": "20261211",
@@ -50,10 +50,10 @@
         "date": "20261211",
         "time": "1200",
         "temperature": 7.0,
-        "condition": "맑음",
-        "sky": "1",
+        "condition": "흐림",
+        "sky": "4",
         "pty": "0",
-        "precipProb": 0
+        "precipProb": 30
       },
       {
         "date": "20261211",
@@ -78,23 +78,23 @@
       {
         "date": "20261211",
         "tempMax": 7.0,
-        "tempMin": 3.0,
-        "precipProb": 30,
-        "amCondition": "흐림",
+        "tempMin": 4.0,
+        "precipProb": 60,
+        "amCondition": "비",
         "pmCondition": "맑음"
       },
       {
         "date": "20261212",
         "tempMax": 7.0,
-        "tempMin": -2.0,
+        "tempMin": -1.0,
         "precipProb": 20,
         "amCondition": "맑음",
         "pmCondition": "맑음"
       },
       {
         "date": "20261213",
-        "tempMax": 7.0,
-        "tempMin": -1.0,
+        "tempMax": 8.0,
+        "tempMin": 0.0,
         "precipProb": 30,
         "amCondition": "맑음",
         "pmCondition": "흐림"
@@ -102,12 +102,12 @@
       {
         "date": "20261214",
         "tempMax": 10.0,
-        "tempMin": 1.0,
+        "tempMin": 3.0,
         "precipProb": 30,
         "amCondition": "흐림",
         "pmCondition": "흐림"
       }
     ]
   },
-  "updatedAt": "2026-12-10T20:10:29Z"
+  "updatedAt": "2026-12-10T20:15:38Z"
 }
