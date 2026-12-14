@@ -8,21 +8,21 @@
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": 11.6,
+    "perceivedTemperature": 11.7,
     "temperature": 11.0,
-    "humidity": 58.7,
-    "occurredAt": "2026-12-14 11:52:10"
+    "humidity": 60.2,
+    "occurredAt": "2026-12-14 11:57:10"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261214",
     "baseTime": "1100",
-    "generatedAt": "2026-12-14T11:55:16+09:00",
+    "generatedAt": "2026-12-14T12:00:38+09:00",
     "hourly": [
       {
         "date": "20261214",
-        "time": "1200",
-        "temperature": 8.0,
+        "time": "1300",
+        "temperature": 9.0,
         "condition": "구름많음",
         "sky": "3",
         "pty": "0",
@@ -30,8 +30,8 @@
       },
       {
         "date": "20261214",
-        "time": "1400",
-        "temperature": 9.0,
+        "time": "1500",
+        "temperature": 10.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -39,8 +39,8 @@
       },
       {
         "date": "20261214",
-        "time": "1600",
-        "temperature": 9.0,
+        "time": "1700",
+        "temperature": 8.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -48,16 +48,7 @@
       },
       {
         "date": "20261214",
-        "time": "1800",
-        "temperature": 7.0,
-        "condition": "흐림",
-        "sky": "4",
-        "pty": "0",
-        "precipProb": 30
-      },
-      {
-        "date": "20261214",
-        "time": "2000",
+        "time": "1900",
         "temperature": 6.0,
         "condition": "흐림",
         "sky": "4",
@@ -66,7 +57,16 @@
       },
       {
         "date": "20261214",
-        "time": "2200",
+        "time": "2100",
+        "temperature": 5.0,
+        "condition": "흐림",
+        "sky": "4",
+        "pty": "0",
+        "precipProb": 30
+      },
+      {
+        "date": "20261214",
+        "time": "2300",
         "temperature": 5.0,
         "condition": "흐림",
         "sky": "4",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-14T02:55:23Z"
+  "updatedAt": "2026-12-14T03:00:45Z"
 }
