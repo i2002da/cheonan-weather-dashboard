@@ -11,13 +11,13 @@
     "perceivedTemperature": 6.1,
     "temperature": 6.1,
     "humidity": 88.1,
-    "occurredAt": "2026-12-17 02:06:59"
+    "occurredAt": "2026-12-17 02:11:59"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
-    "baseDate": "20261216",
-    "baseTime": "2300",
-    "generatedAt": "2026-12-17T02:10:21+09:00",
+    "baseDate": "20261217",
+    "baseTime": "0200",
+    "generatedAt": "2026-12-17T02:15:36+09:00",
     "hourly": [
       {
         "date": "20261217",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-16T17:10:29Z"
+  "updatedAt": "2026-12-16T17:15:47Z"
 }
