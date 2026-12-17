@@ -8,20 +8,20 @@
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": 4.0,
-    "temperature": 5.8,
-    "humidity": 70.9,
-    "occurredAt": "2026-12-18 03:51:53"
+    "perceivedTemperature": 3.8,
+    "temperature": 5.7,
+    "humidity": 71.8,
+    "occurredAt": "2026-12-18 03:56:53"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261218",
     "baseTime": "0200",
-    "generatedAt": "2026-12-18T03:55:25+09:00",
+    "generatedAt": "2026-12-18T04:00:37+09:00",
     "hourly": [
       {
         "date": "20261218",
-        "time": "0400",
+        "time": "0500",
         "temperature": 3.0,
         "condition": "흐림",
         "sky": "4",
@@ -30,16 +30,7 @@
       },
       {
         "date": "20261218",
-        "time": "0600",
-        "temperature": 2.0,
-        "condition": "흐림",
-        "sky": "4",
-        "pty": "0",
-        "precipProb": 30
-      },
-      {
-        "date": "20261218",
-        "time": "0800",
+        "time": "0700",
         "temperature": 1.0,
         "condition": "맑음",
         "sky": "1",
@@ -48,7 +39,16 @@
       },
       {
         "date": "20261218",
-        "time": "1000",
+        "time": "0900",
+        "temperature": 1.0,
+        "condition": "맑음",
+        "sky": "1",
+        "pty": "0",
+        "precipProb": 0
+      },
+      {
+        "date": "20261218",
+        "time": "1100",
         "temperature": 2.0,
         "condition": "구름많음",
         "sky": "3",
@@ -57,7 +57,7 @@
       },
       {
         "date": "20261218",
-        "time": "1200",
+        "time": "1300",
         "temperature": 3.0,
         "condition": "맑음",
         "sky": "1",
@@ -66,7 +66,7 @@
       },
       {
         "date": "20261218",
-        "time": "1400",
+        "time": "1500",
         "temperature": 4.0,
         "condition": "맑음",
         "sky": "1",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-17T18:55:34Z"
+  "updatedAt": "2026-12-17T19:00:45Z"
 }
