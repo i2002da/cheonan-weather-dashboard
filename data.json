@@ -17,12 +17,21 @@
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261219",
     "baseTime": "1400",
-    "generatedAt": "2026-12-19T14:50:23+09:00",
+    "generatedAt": "2026-12-19T15:05:20+09:00",
     "hourly": [
       {
         "date": "20261219",
-        "time": "1500",
-        "temperature": 3.0,
+        "time": "1600",
+        "temperature": 2.0,
+        "condition": "구름많음",
+        "sky": "3",
+        "pty": "0",
+        "precipProb": 20
+      },
+      {
+        "date": "20261219",
+        "time": "1800",
+        "temperature": 0.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -30,25 +39,7 @@
       },
       {
         "date": "20261219",
-        "time": "1700",
-        "temperature": 1.0,
-        "condition": "흐림",
-        "sky": "4",
-        "pty": "0",
-        "precipProb": 30
-      },
-      {
-        "date": "20261219",
-        "time": "1900",
-        "temperature": -1.0,
-        "condition": "흐림",
-        "sky": "4",
-        "pty": "0",
-        "precipProb": 30
-      },
-      {
-        "date": "20261219",
-        "time": "2100",
+        "time": "2000",
         "temperature": -2.0,
         "condition": "흐림",
         "sky": "4",
@@ -57,7 +48,16 @@
       },
       {
         "date": "20261219",
-        "time": "2300",
+        "time": "2200",
+        "temperature": -2.0,
+        "condition": "흐림",
+        "sky": "4",
+        "pty": "0",
+        "precipProb": 30
+      },
+      {
+        "date": "20261220",
+        "time": "0000",
         "temperature": -3.0,
         "condition": "흐림",
         "sky": "4",
@@ -66,8 +66,8 @@
       },
       {
         "date": "20261220",
-        "time": "0100",
-        "temperature": -3.0,
+        "time": "0200",
+        "temperature": -4.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-19T06:02:34Z"
+  "updatedAt": "2026-12-19T06:05:28Z"
 }
