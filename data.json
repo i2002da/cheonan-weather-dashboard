@@ -8,21 +8,21 @@
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": -2.2,
-    "temperature": -2.2,
-    "humidity": 71.9,
-    "occurredAt": "2026-12-20 19:51:38"
+    "perceivedTemperature": -2.3,
+    "temperature": -2.3,
+    "humidity": 72.8,
+    "occurredAt": "2026-12-20 19:56:38"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261220",
     "baseTime": "1700",
-    "generatedAt": "2026-12-20T19:55:20+09:00",
+    "generatedAt": "2026-12-20T20:00:40+09:00",
     "hourly": [
       {
         "date": "20261220",
-        "time": "2000",
-        "temperature": -1.0,
+        "time": "2100",
+        "temperature": -2.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -30,7 +30,7 @@
       },
       {
         "date": "20261220",
-        "time": "2200",
+        "time": "2300",
         "temperature": -2.0,
         "condition": "맑음",
         "sky": "1",
@@ -39,7 +39,7 @@
       },
       {
         "date": "20261221",
-        "time": "0000",
+        "time": "0100",
         "temperature": -3.0,
         "condition": "맑음",
         "sky": "1",
@@ -48,16 +48,7 @@
       },
       {
         "date": "20261221",
-        "time": "0200",
-        "temperature": -3.0,
-        "condition": "맑음",
-        "sky": "1",
-        "pty": "0",
-        "precipProb": 0
-      },
-      {
-        "date": "20261221",
-        "time": "0400",
+        "time": "0300",
         "temperature": -4.0,
         "condition": "맑음",
         "sky": "1",
@@ -66,7 +57,16 @@
       },
       {
         "date": "20261221",
-        "time": "0600",
+        "time": "0500",
+        "temperature": -6.0,
+        "condition": "맑음",
+        "sky": "1",
+        "pty": "0",
+        "precipProb": 0
+      },
+      {
+        "date": "20261221",
+        "time": "0700",
         "temperature": -6.0,
         "condition": "맑음",
         "sky": "1",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-20T10:55:29Z"
+  "updatedAt": "2026-12-20T11:00:47Z"
 }
