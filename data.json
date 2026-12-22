@@ -10,27 +10,18 @@
     "name": "천안아이파크 6단지",
     "perceivedTemperature": 3.9,
     "temperature": 3.9,
-    "humidity": 67.6,
-    "occurredAt": "2026-12-22 20:55:17"
+    "humidity": 67.1,
+    "occurredAt": "2026-12-22 21:00:16"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261222",
     "baseTime": "2000",
-    "generatedAt": "2026-12-22T20:45:28+09:00",
+    "generatedAt": "2026-12-22T21:00:42+09:00",
     "hourly": [
       {
         "date": "20261222",
-        "time": "2100",
-        "temperature": 2.0,
-        "condition": "구름많음",
-        "sky": "3",
-        "pty": "0",
-        "precipProb": 20
-      },
-      {
-        "date": "20261222",
-        "time": "2300",
+        "time": "2200",
         "temperature": 2.0,
         "condition": "구름많음",
         "sky": "3",
@@ -39,8 +30,8 @@
       },
       {
         "date": "20261223",
-        "time": "0100",
-        "temperature": 1.0,
+        "time": "0000",
+        "temperature": 2.0,
         "condition": "구름많음",
         "sky": "3",
         "pty": "0",
@@ -48,16 +39,16 @@
       },
       {
         "date": "20261223",
-        "time": "0300",
+        "time": "0200",
         "temperature": 2.0,
-        "condition": "맑음",
-        "sky": "1",
+        "condition": "구름많음",
+        "sky": "3",
         "pty": "0",
-        "precipProb": 0
+        "precipProb": 20
       },
       {
         "date": "20261223",
-        "time": "0500",
+        "time": "0400",
         "temperature": 1.0,
         "condition": "맑음",
         "sky": "1",
@@ -66,7 +57,16 @@
       },
       {
         "date": "20261223",
-        "time": "0700",
+        "time": "0600",
+        "temperature": 1.0,
+        "condition": "맑음",
+        "sky": "1",
+        "pty": "0",
+        "precipProb": 0
+      },
+      {
+        "date": "20261223",
+        "time": "0800",
         "temperature": 1.0,
         "condition": "맑음",
         "sky": "1",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-22T11:56:59Z"
+  "updatedAt": "2026-12-22T12:00:52Z"
 }
