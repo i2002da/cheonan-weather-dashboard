@@ -10,18 +10,18 @@
     "name": "천안아이파크 6단지",
     "perceivedTemperature": 3.8,
     "temperature": 3.8,
-    "humidity": 74.8,
-    "occurredAt": "2026-12-24 22:55:08"
+    "humidity": 72.7,
+    "occurredAt": "2026-12-24 23:00:08"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261224",
     "baseTime": "2000",
-    "generatedAt": "2026-12-24T22:50:25+09:00",
+    "generatedAt": "2026-12-24T23:00:39+09:00",
     "hourly": [
       {
-        "date": "20261224",
-        "time": "2300",
+        "date": "20261225",
+        "time": "0000",
         "temperature": 3.0,
         "condition": "흐림",
         "sky": "4",
@@ -30,7 +30,7 @@
       },
       {
         "date": "20261225",
-        "time": "0100",
+        "time": "0200",
         "temperature": 3.0,
         "condition": "흐림",
         "sky": "4",
@@ -39,16 +39,7 @@
       },
       {
         "date": "20261225",
-        "time": "0300",
-        "temperature": 3.0,
-        "condition": "흐림",
-        "sky": "4",
-        "pty": "0",
-        "precipProb": 30
-      },
-      {
-        "date": "20261225",
-        "time": "0500",
+        "time": "0400",
         "temperature": 2.0,
         "condition": "흐림",
         "sky": "4",
@@ -57,7 +48,16 @@
       },
       {
         "date": "20261225",
-        "time": "0700",
+        "time": "0600",
+        "temperature": 2.0,
+        "condition": "흐림",
+        "sky": "4",
+        "pty": "0",
+        "precipProb": 30
+      },
+      {
+        "date": "20261225",
+        "time": "0800",
         "temperature": 1.0,
         "condition": "흐림",
         "sky": "4",
@@ -66,12 +66,12 @@
       },
       {
         "date": "20261225",
-        "time": "0900",
+        "time": "1000",
         "temperature": 2.0,
-        "condition": "맑음",
-        "sky": "1",
+        "condition": "흐림",
+        "sky": "4",
         "pty": "0",
-        "precipProb": 0
+        "precipProb": 30
       }
     ],
     "daily": [
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T13:56:59Z"
+  "updatedAt": "2026-12-24T14:00:50Z"
 }
