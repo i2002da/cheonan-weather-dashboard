@@ -10,27 +10,18 @@
     "name": "천안아이파크 6단지",
     "perceivedTemperature": -12.8,
     "temperature": -7.9,
-    "humidity": 64.3,
-    "occurredAt": "2026-12-26 03:55:02"
+    "humidity": 64.1,
+    "occurredAt": "2026-12-26 04:00:02"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261226",
     "baseTime": "0200",
-    "generatedAt": "2026-12-26T03:55:23+09:00",
+    "generatedAt": "2026-12-26T04:00:35+09:00",
     "hourly": [
       {
         "date": "20261226",
-        "time": "0400",
-        "temperature": -9.0,
-        "condition": "구름많음",
-        "sky": "3",
-        "pty": "0",
-        "precipProb": 20
-      },
-      {
-        "date": "20261226",
-        "time": "0600",
+        "time": "0500",
         "temperature": -10.0,
         "condition": "구름많음",
         "sky": "3",
@@ -39,7 +30,7 @@
       },
       {
         "date": "20261226",
-        "time": "0800",
+        "time": "0700",
         "temperature": -11.0,
         "condition": "맑음",
         "sky": "1",
@@ -48,8 +39,8 @@
       },
       {
         "date": "20261226",
-        "time": "1000",
-        "temperature": -9.0,
+        "time": "0900",
+        "temperature": -10.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -57,8 +48,8 @@
       },
       {
         "date": "20261226",
-        "time": "1200",
-        "temperature": -7.0,
+        "time": "1100",
+        "temperature": -8.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -66,7 +57,16 @@
       },
       {
         "date": "20261226",
-        "time": "1400",
+        "time": "1300",
+        "temperature": -6.0,
+        "condition": "맑음",
+        "sky": "1",
+        "pty": "0",
+        "precipProb": 0
+      },
+      {
+        "date": "20261226",
+        "time": "1500",
         "temperature": -5.0,
         "condition": "맑음",
         "sky": "1",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25T18:55:30Z"
+  "updatedAt": "2026-12-25T19:00:46Z"
 }
