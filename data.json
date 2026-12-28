@@ -8,20 +8,20 @@
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": 2.3,
-    "temperature": 2.3,
-    "humidity": 72.4,
-    "occurredAt": "2026-12-28 11:59:51"
+    "perceivedTemperature": 2.4,
+    "temperature": 2.4,
+    "humidity": 71.3,
+    "occurredAt": "2026-12-28 12:04:51"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261228",
     "baseTime": "1100",
-    "generatedAt": "2026-12-28T11:55:21+09:00",
+    "generatedAt": "2026-12-28T12:05:21+09:00",
     "hourly": [
       {
         "date": "20261228",
-        "time": "1200",
+        "time": "1300",
         "temperature": 2.0,
         "condition": "흐림",
         "sky": "4",
@@ -30,16 +30,7 @@
       },
       {
         "date": "20261228",
-        "time": "1400",
-        "temperature": 3.0,
-        "condition": "구름많음",
-        "sky": "3",
-        "pty": "0",
-        "precipProb": 20
-      },
-      {
-        "date": "20261228",
-        "time": "1600",
+        "time": "1500",
         "temperature": 3.0,
         "condition": "맑음",
         "sky": "1",
@@ -48,8 +39,8 @@
       },
       {
         "date": "20261228",
-        "time": "1800",
-        "temperature": 0.0,
+        "time": "1700",
+        "temperature": 1.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
@@ -57,7 +48,7 @@
       },
       {
         "date": "20261228",
-        "time": "2000",
+        "time": "1900",
         "temperature": -1.0,
         "condition": "맑음",
         "sky": "1",
@@ -66,7 +57,16 @@
       },
       {
         "date": "20261228",
-        "time": "2200",
+        "time": "2100",
+        "temperature": -1.0,
+        "condition": "맑음",
+        "sky": "1",
+        "pty": "0",
+        "precipProb": 0
+      },
+      {
+        "date": "20261228",
+        "time": "2300",
         "temperature": -2.0,
         "condition": "맑음",
         "sky": "1",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-28T03:02:21Z"
+  "updatedAt": "2026-12-28T03:05:31Z"
 }
