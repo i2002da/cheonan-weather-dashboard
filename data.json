@@ -10,18 +10,18 @@
     "name": "천안아이파크 6단지",
     "perceivedTemperature": -1.0,
     "temperature": -1.0,
-    "humidity": 71.5,
-    "occurredAt": "2026-12-29 18:54:42"
+    "humidity": 71.6,
+    "occurredAt": "2026-12-29 18:59:41"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261229",
     "baseTime": "1700",
-    "generatedAt": "2026-12-29T18:55:23+09:00",
+    "generatedAt": "2026-12-29T19:00:38+09:00",
     "hourly": [
       {
         "date": "20261229",
-        "time": "1900",
+        "time": "2000",
         "temperature": -1.0,
         "condition": "맑음",
         "sky": "1",
@@ -30,16 +30,7 @@
       },
       {
         "date": "20261229",
-        "time": "2100",
-        "temperature": -2.0,
-        "condition": "맑음",
-        "sky": "1",
-        "pty": "0",
-        "precipProb": 0
-      },
-      {
-        "date": "20261229",
-        "time": "2300",
+        "time": "2200",
         "temperature": -2.0,
         "condition": "맑음",
         "sky": "1",
@@ -48,7 +39,7 @@
       },
       {
         "date": "20261230",
-        "time": "0100",
+        "time": "0000",
         "temperature": -2.0,
         "condition": "맑음",
         "sky": "1",
@@ -57,7 +48,7 @@
       },
       {
         "date": "20261230",
-        "time": "0300",
+        "time": "0200",
         "temperature": -3.0,
         "condition": "맑음",
         "sky": "1",
@@ -66,12 +57,21 @@
       },
       {
         "date": "20261230",
-        "time": "0500",
-        "temperature": -5.0,
+        "time": "0400",
+        "temperature": -4.0,
         "condition": "맑음",
         "sky": "1",
         "pty": "0",
         "precipProb": 0
+      },
+      {
+        "date": "20261230",
+        "time": "0600",
+        "temperature": -5.0,
+        "condition": "구름많음",
+        "sky": "3",
+        "pty": "0",
+        "precipProb": 20
       }
     ],
     "daily": [
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29T09:55:31Z"
+  "updatedAt": "2026-12-29T10:00:47Z"
 }
