@@ -1,17 +1,17 @@
 {
   "site5": {
     "name": "천안아이파크 5단지",
-    "perceivedTemperature": 3.1,
-    "temperature": 3.1,
-    "humidity": 64.6,
-    "occurredAt": "2026-12-31 11:04:54"
+    "perceivedTemperature": 3.0,
+    "temperature": 3.0,
+    "humidity": 65.0,
+    "occurredAt": "2026-12-31 11:09:53"
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": 2.5,
-    "temperature": 2.5,
-    "humidity": 65.9,
-    "occurredAt": "2026-12-31 11:04:35"
+    "perceivedTemperature": 2.4,
+    "temperature": 2.4,
+    "humidity": 66.2,
+    "occurredAt": "2026-12-31 11:09:35"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-31T02:05:36Z"
+  "updatedAt": "2026-12-31T02:12:02Z"
 }
