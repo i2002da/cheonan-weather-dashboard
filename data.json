@@ -1,28 +1,28 @@
 {
   "site5": {
     "name": "천안아이파크 5단지",
-    "perceivedTemperature": 4.3,
-    "temperature": 4.3,
+    "perceivedTemperature": 4.7,
+    "temperature": 4.7,
     "humidity": 59.2,
-    "occurredAt": "2026-12-31 11:54:53"
+    "occurredAt": "2026-12-31 11:59:53"
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": 3.7,
-    "temperature": 3.7,
-    "humidity": 63.9,
-    "occurredAt": "2026-12-31 11:54:36"
+    "perceivedTemperature": 3.8,
+    "temperature": 3.8,
+    "humidity": 63.1,
+    "occurredAt": "2026-12-31 11:59:35"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20261231",
     "baseTime": "1100",
-    "generatedAt": "2026-12-31T11:50:25+09:00",
+    "generatedAt": "2026-12-31T12:00:42+09:00",
     "hourly": [
       {
         "date": "20261231",
-        "time": "1200",
-        "temperature": 5.0,
+        "time": "1300",
+        "temperature": 6.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -30,16 +30,16 @@
       },
       {
         "date": "20261231",
-        "time": "1400",
-        "temperature": 5.0,
-        "condition": "흐림",
+        "time": "1500",
+        "temperature": 4.0,
+        "condition": "비",
         "sky": "4",
-        "pty": "0",
-        "precipProb": 30
+        "pty": "1",
+        "precipProb": 60
       },
       {
         "date": "20261231",
-        "time": "1600",
+        "time": "1700",
         "temperature": 3.0,
         "condition": "비",
         "sky": "4",
@@ -48,17 +48,17 @@
       },
       {
         "date": "20261231",
-        "time": "1800",
-        "temperature": 1.0,
-        "condition": "비/눈",
+        "time": "1900",
+        "temperature": 0.0,
+        "condition": "눈",
         "sky": "4",
-        "pty": "2",
+        "pty": "3",
         "precipProb": 60
       },
       {
         "date": "20261231",
-        "time": "2000",
-        "temperature": -1.0,
+        "time": "2100",
+        "temperature": -2.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -66,8 +66,8 @@
       },
       {
         "date": "20261231",
-        "time": "2200",
-        "temperature": -3.0,
+        "time": "2300",
+        "temperature": -5.0,
         "condition": "흐림",
         "sky": "4",
         "pty": "0",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-31T02:57:02Z"
+  "updatedAt": "2026-12-31T03:00:51Z"
 }
