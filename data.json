@@ -1,27 +1,27 @@
 {
   "site5": {
     "name": "천안아이파크 5단지",
-    "perceivedTemperature": -7.3,
-    "temperature": -2.9,
-    "humidity": 51.7,
-    "occurredAt": "2027-01-01 12:54:46"
+    "perceivedTemperature": -8.4,
+    "temperature": -3.8,
+    "humidity": 51.6,
+    "occurredAt": "2027-01-01 12:59:46"
   },
   "site6": {
     "name": "천안아이파크 6단지",
-    "perceivedTemperature": -3.7,
-    "temperature": 0.0,
-    "humidity": 47.0,
-    "occurredAt": "2027-01-01 12:54:29"
+    "perceivedTemperature": -4.2,
+    "temperature": -0.4,
+    "humidity": 49.4,
+    "occurredAt": "2027-01-01 12:59:29"
   },
   "weather": {
     "location": "충남 천안시 서북구 성성동 (천안농협하나로 성성점 인근)",
     "baseDate": "20270101",
     "baseTime": "1100",
-    "generatedAt": "2027-01-01T12:55:16+09:00",
+    "generatedAt": "2027-01-01T13:00:33+09:00",
     "hourly": [
       {
         "date": "20270101",
-        "time": "1300",
+        "time": "1400",
         "temperature": -6.0,
         "condition": "맑음",
         "sky": "1",
@@ -30,7 +30,7 @@
       },
       {
         "date": "20270101",
-        "time": "1500",
+        "time": "1600",
         "temperature": -6.0,
         "condition": "맑음",
         "sky": "1",
@@ -39,7 +39,7 @@
       },
       {
         "date": "20270101",
-        "time": "1700",
+        "time": "1800",
         "temperature": -6.0,
         "condition": "맑음",
         "sky": "1",
@@ -48,7 +48,7 @@
       },
       {
         "date": "20270101",
-        "time": "1900",
+        "time": "2000",
         "temperature": -7.0,
         "condition": "맑음",
         "sky": "1",
@@ -57,7 +57,7 @@
       },
       {
         "date": "20270101",
-        "time": "2100",
+        "time": "2200",
         "temperature": -8.0,
         "condition": "구름많음",
         "sky": "3",
@@ -65,8 +65,8 @@
         "precipProb": 20
       },
       {
-        "date": "20270101",
-        "time": "2300",
+        "date": "20270102",
+        "time": "0000",
         "temperature": -9.0,
         "condition": "구름많음",
         "sky": "3",
@@ -109,5 +109,5 @@
       }
     ]
   },
-  "updatedAt": "2027-01-01T03:55:25Z"
+  "updatedAt": "2027-01-01T04:00:41Z"
 }
